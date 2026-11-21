@@ -71,10 +71,10 @@ Se -- mi -- na -- to come un se -- me,
 Le mie li -- nee, i miei seg -- menti,
  i miei cer -- chi, gli epi -- cen -- tri,
  na -- sce -- ranno anco -- ra a mag -- gio,
- ma sarà un nuo -- vo lingu -- ag -- gio.
+ ma sarà un nuo -- vo lin -- gu -- ag -- gio.
  
 Sa -- ran -- no co -- di -- ci ci -- fra -- ti,
-Nella forma incapsulati
+Nel -- la for -- ma inca -- psu -- lati
  E saran nuove risposte
  a domande ora non poste.
 Quello che io non ho osato
@@ -108,9 +108,9 @@ melodiaVoce = \relative g'' {
    r8 a16 a d8 c bes16 a c8 bes8 r8 | %Le mie linee..
    bes16  bes bes8 bes 8 r8 c16 d16 d 8 d r8| % i miei cerchi
    d16 d d8 ees 8 f g g d4| % nasceranno ancoea...
-  d16 d g8 ees c bes c a4 | % ma sarà...
-  r8 d8 g bes d |
-  d8 c bes c c
+  d16 d ees8 ees d c bes c a | % ma sarà...
+  r8 d8 g bes d16 d c8 bes c16 c | %Saranno codici cifrati
+  r 8 d,16 d c'8 bes a g f 
   
 }
 bassoGuida = \fixed c {
