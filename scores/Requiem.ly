@@ -75,8 +75,8 @@ Le mie li -- nee, i miei seg -- menti,
  
 Sa -- ran -- no co -- di -- ci ci -- fra -- ti,
 Nel -- la for -- ma inca -- psu -- lati
- E saran nuove risposte
- a domande ora non poste.
+ E sa -- ran nuo -- ve ris -- pos -- te
+ a doman -- de ora non po -- ste.
 Quello che io non ho osato
  lo farà chi  ancor non nato,
  dentro la sua religione,
@@ -110,8 +110,9 @@ melodiaVoce = \relative g'' {
    d16 d d8 ees 8 f g g d4| % nasceranno ancoea...
   d16 d ees8 ees d c bes c a | % ma sarà...
   r8 d8 g bes d16 d c8 bes c16 c | %Saranno codici cifrati
-  r 8 d,16 d c'8 bes a g f 
-  
+  r 8 d,16 d c'8 bes a g f4| %Nella forma incapsulati
+  r8 f16 g16 bes8 c d d16 d8. a8|
+  r8 a16 bes bes8 bes c d d8.
 }
 bassoGuida = \fixed c {
   \global
