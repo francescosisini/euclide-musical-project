@@ -77,8 +77,8 @@ Sa -- ran -- no co -- di -- ci ci -- fra -- ti,
 Nel -- la for -- ma inca -- psu -- lati
  E sa -- ran nuo -- ve ris -- pos -- te
  a doman -- de ora non po -- ste.
-Quello che io non ho osato
- lo farà chi  ancor non nato,
+Quel -- lo che io non ho o -- sa -- to
+ lo fa -- rà chi  ancor non na -- to,
  dentro la sua religione,
  superando l’esaustione.
 E con calcolo essenziale,
@@ -111,8 +111,11 @@ melodiaVoce = \relative g'' {
   d16 d ees8 ees d c bes c a | % ma sarà...
   r8 d8 g bes d16 d c8 bes c16 c | %Saranno codici cifrati
   r 8 d,16 d c'8 bes a g f4| %Nella forma incapsulati
-  r8 f16 g16 bes8 c d d16 d8. a8|
-  r8 a16 bes bes8 bes c d d8.
+  r8 f16 g16 bes8 c d d16 d8. a8| %e saran nuove risposte
+  r8 a16 bes bes8 bes c d8. d8. | % a domande ora non poste
+  r8 g,8 f16 ees d8  a8 d8 a8 c8| % quello che io non ho osato
+  bes r4 r2 |
+  r8 bes c16 d ees8 f g g g| % lo farà chi 
 }
 bassoGuida = \fixed c {
   \global
@@ -124,7 +127,10 @@ bassoGuida = \fixed c {
 
 % Accordi: una misura ciascuno (allineati alle 8 misure dell'arpeggio)
 accordi = \chordmode {
-  d1:m g1:m  d1:m g1:m
+  g1:m d1:7  g1:m d1:7
+  c2:m g2:m d1:7 
+  d2:7 ees2 ees2 bes2
+  bes2 d2:7 d1:7
  
   
  
