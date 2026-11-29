@@ -79,9 +79,9 @@ Nel -- la for -- ma inca -- psu -- lati
  a doman -- de ora non po -- ste.
 Quel -- lo che io non ho o -- sa -- to
  lo fa -- rà chi  ancor non na -- to,
- dentro la sua religione,
- superando l’esaustione.
-E con calcolo essenziale,
+ den -- tro la sua re -- li -- gio -- ne,
+ su -- pe -- ran -- do l’e -- sau -- stio -- ne.
+E con cal -- co -- lo essen -- ziale,
  senza usar riga e compasso,
  parlerà degli infiniti
  senza più sembrare pazzo.
@@ -115,7 +115,12 @@ melodiaVoce = \relative g'' {
   r8 a16 bes bes8 bes c d8. d8. | % a domande ora non poste
   r8 g,8 f16 ees d8  a8 d8 a8 c8| % quello che io non ho osato
   bes r4 r2 |
-  r8 bes c16 d ees8 f g g g| % lo farà chi 
+  r8 bes c16 d ees8 f g g ges4| % lo farà chi 
+  r8 d16 d g8  f16 ees d8 f8 ees4 | % dentro la sua religione
+  r8 ees16 g bes8 bes  a8 g8 bes  a | % superando l'esaustion
+  r8 g16 g g8 s a bes bes g  | % e con calcolo essenziale
+  
+
 }
 bassoGuida = \fixed c {
   \global
@@ -131,6 +136,12 @@ accordi = \chordmode {
   c2:m g2:m d1:7 
   d2:7 ees2 ees2 bes2
   bes2 d2:7 d1:7
+  g2:m c2:m f2 bes2
+  g2:m d2:7 d1:7
+  g2:m d2:7
+  d1:7 g2:m d2:7
+  c1:m g1:m
+  e4:n
  
   
  
