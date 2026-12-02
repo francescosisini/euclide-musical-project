@@ -88,11 +88,11 @@ E con cal -- co -- lo essen -- zia -- le,
 Qui si spe -- gne ad Ales -- san -- dria
  il mio fuo -- co del -- la vi -- ta,
  e sa -- ran -- no ora le mu -- se
- a de -- ci -- de -- re se è ser -- vi -- ta.
-Lasceranno un epitaffio,
- un’epigrafe la mia:
- nella terra giace Euclide,
- che studiò la geometria.
+ a de -- ci -- de -- re se_è ser -- vi -- ta.
+La -- sce -- ran -- no un epi -- taf -- fio,
+ un’  epi -- gra -- fe la mi -- a: 
+ nel -- la ter -- ra gia -- ce_Eu -- cli -- de,
+ che stu -- diò la geo -- me -- tria.
 }
 melodiaVoce = \relative g'' {
   \global
@@ -125,7 +125,13 @@ melodiaVoce = \relative g'' {
   d,8 g bes bes a g bes bes |
   a8 g16 a8 g ges g a a r16 |
   ees f16 g8 g g a bes  f8. r16
-  f16 g8 bes f ees d d
+  f16 g8 bes f ees ees d d d|
+  g16 a16 bes8 a8. g16 a16 bes 8 g8. r16|
+  bes,16 g'8 bes16 a8 g a bes4 r8 |
+  
+  g16 a16 bes16 bes8 r8 a g bes 16 bes 8 r8|
+  bes8 bes a4 r4 d,|
+  bes' a g2
   
 
 }
@@ -153,6 +159,9 @@ accordi = \chordmode {
   d1:7
   g1:m d1:7
   c1:m bes1:m
+  c1:m g1:m
+  d1:7 d1:7
+  g1:m
  
   
  
