@@ -113,9 +113,9 @@ melodiaVoce = \relative g'' {
   r 8 d,16 d c'8 bes a g f4| %Nella forma incapsulati
   r8 f16 g16 bes8 c d d16 d8. a8| %e saran nuove risposte
   r8 a16 bes bes8 bes c d8. d8. | % a domande ora non poste
-  r8 g,8 f16 ees d8  a8 d8 a8 c8| % quello che io non ho osato
-  bes r4 r2 |
-  r8 bes c16 d ees8 f g g ges4| % lo farà chi 
+  r8 g,8 f16 ees d8  a8 d8 a8 c16 c16| % quello che io non ho osato
+  %bes r4 r2 |
+  r8 bes c16 d ees8 f g g ges8| % lo farà chi 
   r8 d16 ees g8  f16 ees d8 f8 ees4 | % dentro la sua religione
   r8 ees16 g bes8 bes  a8 g8 bes  a | % superando l'esaustion
   r8 g16 g g8 g  a8  bes8 bes g8  | % e con calcolo essenziale
@@ -152,7 +152,8 @@ accordi = \chordmode {
   g2:m c2:m f2 bes2
   g2:m d2:7 d1:7
   g2:m d2:7
-  d1:7 g2:m d2:7
+  %d1:7 
+  g2:m d2:7
   c1:m g1:m
   ees1 g1:m
   ees1 d1:7
