@@ -73,17 +73,17 @@ O -- ra_ho de -- ci -- so: de -- vo par -- ti -- re.
 Per A -- les -- san -- dri -- a.
 
 
-A Ci -- re -- ne mi_a -- spet -- ta u -- no stu -- dio incom -- piu -- to,
-ma_pas -- sa -- re vi -- a ter -- ra sa -- reb -- be as -- sai ar -- di -- to.
-U -- na co -- lo -- nia lon -- ta -- na, ma for -- se lì pos -- so
-tro -- va -- re le trac -- ce la -- scia -- te da Eu -- dos -- so.
+A_Ci -- re -- ne mi_a -- spet -- ta uno stu -- dio in -- com -- piu -- to,
+ma_pas -- sa -- re vi -- a ter -- ra sa -- reb -- be assai ardi -- to.
+Una co -- lo -- nia lon -- ta -- na, ma for -- se lì pos -- so
+tro -- va -- re le trac -- ce la -- scia -- te da Eudos -- so.
 
 
-Da Me -- ga -- ra la rot -- ta si può dir si -- cu -- ra.
+Da Me -- ga -- ra la rot -- ta la si può dir si -- cu -- ra.
 Viag -- gian -- do per ma -- re, che pur fa pa -- u -- ra,
-af -- fron -- ta -- re il de -- ser -- to sa -- reb -- be ir -- re -- a -- le.
-È un por -- to lon -- ta -- no a cui de -- vo ar -- ri -- va -- re:
-A -- les -- san -- dria.
+af -- fron -- ta -- re_il de -- ser -- to sa -- reb -- be ir -- re -- a -- le.
+È_un por -- to lon -- ta -- no a_cui de -- vo ar -- ri -- va -- re:
+di A -- les -- san -- dri -- a.
 
 
 Il cie -- lo è pu -- li -- to dai ven -- ti e -- te -- si -- i,
@@ -97,7 +97,7 @@ melodiaVoce = \relative g' {
   %d4 a8 d4  a8 	d8 c |
   %bes4. g4. r4	|
   \override NoteHead.style = #'cross
-  c16 c  c r c  r  c c  c  c c r r 4|
+  c16 c  c r c  r  c c  c  c c r r 4| \break
  
   % Ritorno al canto
   \revert NoteHead.style
@@ -109,11 +109,46 @@ melodiaVoce = \relative g' {
   f8 g g4 f8 ees ees4
   f8 f4 ees8 d8 d4 r8
   ees8 ees4 d8 c c4 r8
-  c8 d ees f4 g8 c,4 
-  r1
-  \tuplet 3/2 { c8 d ees }  c8 c d ees8 r4
-  \tuplet 3/2 { c8 d ees }  c8 c d ees8 r4
- \tuplet 3/2 { c8 g' aes }  g8 f g aes8 r4
+  c8 d ees f4 g8 c,4 \break
+ 
+ %-------------
+ 
+    \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d} % a cirene...
+  \tuplet 3/2 {c bes d} \tuplet 3/2 {c bes c~} c8 g4 r8 r2 |
+  
+    \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d} % ma passare
+  \tuplet 3/2 {c bes d} \tuplet 3/2 {c bes c} g'4 r4 r2 |
+  
+  
+   \tuplet 3/2 { g8 aes bes }  \tuplet 3/2 {aes g aes} % una colonia..
+  \tuplet 3/2 {g f g} \tuplet 3/2 {f ees f~} f8 d4 r8 r2 |
+  
+    \tuplet 3/2 { d8 ees f }  \tuplet 3/2 {g aes g} % trovare le tracce
+  \tuplet 3/2 {ees f ees} \tuplet 3/2 {d ees c~} c8  r8 r4 r2 
+  \break
+  
+  %----------
+  
+    \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d~} d g, r4 % da megara
+    \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d~} d g  r4
+    
+   g16 g8 aes8 g16 f8 g8 f16 ees8 f8 ees16 |
+   d8 d8    r4 r2
+   
+   
+    \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d~} d g, r4 % da megara
+    \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d~} d g  r4
+    
+   g16 g8 aes8 g16 f8 g8 f16 ees8 f8 ees16 |
+   d8 d8   ees4 r2
+   c8 d ees f4 g8 g4 \break
+    
+  
+ 
+  
+  
+
+ 
 }
 bassoGuida = \fixed c {
   \global
@@ -129,7 +164,19 @@ accordi = \chordmode {
   c1:m  bes2 c2:m
   c1:m  bes2 c2:m
   f1:m 	c1:m
-  bes1 aes1 aes1
+  bes1 aes1 
+  aes2 c2:m
+  c1:m c2:m bes4 c4:m
+  c1:m c2:m bes4 c4:m
+  ees1 bes1
+  bes1 c1:m
+  
+  c1:m c1:m
+  ees1 bes1
+  
+  c1:m c1:m
+  ees1 bes1
+  bes1
  
   
  
@@ -176,7 +223,7 @@ arpeggioChitarra = \relative c' {
   
 \new Staff \with {
   instrumentName = "Voce"
-  midiInstrument = "voice oohs"
+  midiInstrument = "piano"
   \override DynamicTextSpanner.staff-padding = #3
 } <<
   \new Voice = "voce" {
@@ -223,5 +270,5 @@ arpeggioChitarra = \relative c' {
     %}
   >>
   \layout { }
-  \midi { \tempo 4 = 90 }
+  \midi { \tempo 4 = 70 }
 }
