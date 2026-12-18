@@ -86,10 +86,10 @@ af -- fron -- ta -- re_il de -- ser -- to sa -- reb -- be ir -- re -- a -- le.
 di A -- les -- san -- dri -- a.
 
 
-Il cie -- lo è pu -- li -- to dai ven -- ti e -- te -- si -- i,
+Il cie -- lo è puli -- to dai ven -- ti e -- te -- si,
 l’a -- ria è leg -- ge -- ra, si può re -- spi -- ra -- re.
-È un cli -- ma di -- ver -- so dal con -- ti -- nen -- ta -- le:
-o -- do -- re di ma -- re, di pie -- tra e pa -- pi -- ro,
+È_un cli -- ma di -- ver -- so dal con -- ti -- nen -- ta -- le:
+o -- do -- re di ma -- re, di pie -- tra e papi -- ro,
 ad A -- les -- san -- dria.
 }
 melodiaVoce = \relative g' {
@@ -109,11 +109,12 @@ melodiaVoce = \relative g' {
   f8 g g4 f8 ees ees4
   f8 f4 ees8 d8 d4 r8
   ees8 ees4 d8 c c4 r8
-  c8 d ees f4 g8 c,4 \break
+   c8 d ees f4 g8 g4~ 
+   g4 r4 r2 \break
  
  %-------------
  
-    \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d} % a cirene...
+    \tuplet 3/2 { c,8 d ees }  \tuplet 3/2 {d c d} % a cirene...
   \tuplet 3/2 {c bes d} \tuplet 3/2 {c bes c~} c8 g4 r8 r2 |
   
     \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d} % ma passare
@@ -132,17 +133,33 @@ melodiaVoce = \relative g' {
     \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d~} d g, r4 % da megara
     \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d~} d g  r4
     
-   g16 g8 aes8 g16 f8 g8 f16 ees8 f8 ees16 |
-   d8 d8    r4 r2
+  g8 g8 aes16 bes16 aes8 g8 r8 r4 |
+  
+  f8 g8 f16 ees16 |
+   f8 d8    r4 r8
    
    
-    \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d~} d g, r4 % da megara
+    \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d~} d g, r4 % affrontare
     \tuplet 3/2 { c8 d ees }  \tuplet 3/2 {d c d~} d g  r4
     
    g16 g8 aes8 g16 f8 g8 f16 ees8 f8 ees16 |
    d8 d8   ees4 r2
-   c8 d ees f4 g8 g4 \break
-    
+   c8 d ees f4 g8 g4~ 
+   g4 r4 r2 \break
+   
+     ees16 ees8   d16 c16 d8  c16 bes c8   
+   bes16 bes bes8 g16 |
+   
+   
+    ees'8 f16 ees16 ees8 f16 ees16 ees8 f16 ees16 
+   ees8 ees16 c16
+   
+   ees16 g8 aes16 g16 g8 aes16 g16 g8 aes16 g16 g8 ees16   
+   
+   f16 f8 g16 f16 f8 g16 f16 f8 g16 f16 f8 d16 
+   r1|
+    c8 d ees f4 g8 g4~ 
+   g4 r4 r2 ||  \break
   
  
   
@@ -176,8 +193,11 @@ accordi = \chordmode {
   
   c1:m c1:m
   ees1 bes1
-  bes1
- 
+  bes1 c1:m
+ c1:m aes1
+ ees1 bes:1
+ ees1:m ees1:m
+ c1:m
   
  
   
