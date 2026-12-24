@@ -43,12 +43,12 @@ testo = \lyricmode {
   e dè
   KÒ -- ra
   PÀ -- sis ge -- NÉ -- se -- os
-  de -- xa -- MÉ -- ni
+  de -- xa -- MÉni
   au -- TÌ dè
   À -- mor -- fos
   % Bridge
-  Quel -- lo che_è co -- stru -- i -- to
-  è_un a -- nel -- lo di ca -- te -- ne,
+  Quel  che_ho co -- stru -- i -- to
+  so -- no anel -- li e_son ca -- te -- ne
   che_u -- ni -- sco -- no sa -- pe -- ri,
   li fan -- no sta -- re_in -- sie -- me.
   % Euclide
@@ -82,13 +82,13 @@ melodiaVoce = \relative c' {
   \tempo 4 = 84
   \barNumberCheck #1
   %\mark \markup \bold "Ritornello"
-   g'8 ees'16 d c8 bes16~aes16 aes4 g4|
-  c8 c d16 ees d8 c4|
-  g4 ees8 f8 g4 ees8 c8 |
-  d8 f8 bes4 f2 \bar "||" \break
+   g'8 ees'16 d c8 bes16~aes16 aes4 ees'4|
+  c8 c d16 ees d8 c4 r4|
+  d8 ees16 f16 ees8 d8 bes4 r4 |
+  g'8 aes8 g4 g4 r4 \bar "||" \break
   % Levare autonomo dopo le quattro battute complete del ritornello.
   \set Timing.measureLength = #(ly:make-moment 3/16)
-  c16 c16 d16 |
+  c,16 c16 d16 |
   \set Timing.measureLength = #(ly:make-moment 1/1)
   \set Score.currentBarNumber = #5
   \barNumberCheck #5
@@ -110,41 +110,39 @@ melodiaVoce = \relative c' {
   % stes-sa gra-zia tu mi vor-rai_i-mi-ta-re
  ees8 ees16 ees16 f8 f16 g8 ees8 r8 ees16 ees16 f16 |
   % ta_al-lo-ra ca-pi-re l’in-fi-ni-to
-  ees8 ees16 ees16 ees8 d16 d16 c8 d16 ees8 d8. |
-  r2 r4 r16 g16 bes16 ees16 |
+  bes,8 ees16 ees16 ees8 d16 d16 c8 d16 ees8 bes8. |
+   r16 bes16 bes16 bes16 
   % lin-guag-gio es-so de-fi-ni-to
- d16 d16 d16 d16 c16 c16 d16 c16 bes8~bes8 r4\bar "||" \break
+ d16 d16 d16 bes16 c16 c16 bes16 c16 bes8~bes8 \bar "||" \break
  
   
   \pageBreak
   \barNumberCheck #17
   \mark \markup \bold "Platone · Timeo 52a–b"
-  g2 ees4 c4 |
-  g4 f8 ees8 g2 |
-  ees2. f4 |
-  bes2. f4 | %\break
-  g8 ees8 f8 g8 ees4 c4 |
-  ees8 f8 bes4 g2 |
-  ees4 g2 ees4 |
-  f2 d4 bes,4 \bar "||" \break
+  c8 c4 r8 bes8 c8 c8 r8 |
+  c8 c c r8 aes8 aes aes r8 |
+  g8 g g r8 g8 bes g r8  |
+  bes8 aes8 bes8 r8 bes8 f8 bes8 r8 | %\break
+  c8 c c r8 r2 |
+  \bar "||" \break
   \barNumberCheck #25
   %\mark \markup \bold "Bridge"
-  c8 d8 ees8 f8 ees8 g8 ees4 |
-  c8 ees8 aes8 g8 f8 ees8 aes8 g8 |
-  g8 bes8 g8 f8 ees8 g8 ees4 |
-  d8 f8 ees8 f8 g8 f8 d4 \bar "||" \break
+  c8 d8 ees8 g8 f8. f8. r8 |
+  ees16 f g8 f8 ees8 d8 d8. d8. |
+  g8 bes8. aes16 aes8 g8. f8 f8.   |
+  g8 g8 g8 g8 g8 g8 g4 \bar "||" \break
   \barNumberCheck #29
   %\mark \markup \bold "Euclide"
-  c4 ees4 g2 |
-  ees8 f8 g4 bes4 g4 |
-  c8 ees8 g4 ees2 |
+  bes,8 ees f g4 f8 ees r8 |
+  ees8 f8 g f4 f8 f8 r8 |
+  f8 f8 g4 f~f |
   f4 d8 f4. bes,4 \bar "||" %\pageBreak
   \barNumberCheck #33
   %\mark \markup \bold "Ritornello"
-  c8 d8 ees8 g4 f8 ees8 d8 |
-  g4 f8 ees8 g4 bes4 |
-  g4 ees8 f8 g4 ees8 c8 |
-  d8 f8 bes4 f2 \bar "||" \break
+   g,8 ees'16 d c8 bes16~aes16 aes4 ees'4|
+  c8 c d16 ees d8 c4 r4|
+  d8 ees16 f16 ees8 d8 bes4 r4 |
+  g'8 aes8 g4 g4 r4 \bar "||" \break
   \barNumberCheck #37
   %\mark \markup \bold "Strofa 3"
   c8 ees8 f4 g4 ees4 |
@@ -166,7 +164,7 @@ melodiaVoce = \relative c' {
 
 accordi = \chordmode {
   % Ritornello
-  c1:m | ees1 | c1:m | bes1 |
+  ees1 | aes1 | bes1 | ees1 |
   % Strofa 1
   s16*3
   c1:m | aes1 | ees1 | bes1 |
@@ -174,8 +172,8 @@ accordi = \chordmode {
   c1:m | aes1 | ees1 | bes1 |
   c1:m | aes1 | ees1 | bes1 |
   % Platone · Timeo 52a–b
-  c1:m | ees1 | c1:m | bes1 |
-  c1:m | ees1 | c1:m | bes1 |
+  bes1 | ees1 | c1:m | bes1 |
+  c1:m | 
   % Bridge
   c1:m | aes1 | ees1 | bes1 |
   % Euclide
@@ -192,19 +190,33 @@ accordi = \chordmode {
 
 \score {
   <<
-    \new ChordNames { \set chordChanges = ##f \accordi }
-    \new Staff { \new Voice = "voce" { \melodiaVoce } }
-    \new Lyrics \lyricsto "voce" { \testo }
-  >>
-  \layout { }
-}
-\score {
-  <<
-    \new Staff \with { midiInstrument = "clarinet" } { \melodiaVoce }
-    \new Staff \with {
+    \new ChordNames \with {
       midiInstrument = "acoustic grand"
-      midiMaximumVolume = #0.42
-    } { \accordi }
+      midiMinimumVolume = #0.0
+      midiMaximumVolume = #0.0
+    } {
+      \set chordChanges = ##f
+      \accordi
+    }
+
+    \new Staff \with {
+      instrumentName = "Voce"
+      midiInstrument = "piano"
+      \override DynamicTextSpanner.staff-padding = #3
+    } <<
+      \new Voice = "voce" {
+        \dynamicUp
+        \set Staff.midiMinimumVolume = #0.7
+        \set Staff.midiMaximumVolume = #1.0
+        \melodiaVoce
+      }
+    >>
+
+    \new Lyrics \lyricsto "voce" {
+      \testo
+    }
   >>
+
+  \layout { }
   \midi { \tempo 4 = 84 }
 }
