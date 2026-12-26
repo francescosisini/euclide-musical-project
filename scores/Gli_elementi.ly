@@ -52,26 +52,26 @@ testo = \lyricmode {
   che_u -- ni -- sco -- no sa -- pe -- ri,
   li fan -- no sta -- re_in -- sie -- me.
   % Euclide
-  Ta au -- TÀ
-  tois au -- TOÌS Ì -- sa
-  kai al -- LÌ -- lois
-  ES -- tìn Ì -- sa
+  % Euclide · Elementi, Libro I, Nozione comune 1
+  Ta to au -- TÒ
+  Ì -- sa kai al -- LÌ -- lois
+  es -- TÌN Ì -- sa
   % Ritornello
-  Dal -- le pre -- mes -- se scen -- de_a
+   Dal -- le pre -- mes -- se scen -- de a
   ter -- ra_il sa -- pe -- re
   co -- me vo -- le -- va -- si
   di -- mo -- stra -- re!
   % Strofa 3
-  E c’è sol -- tan -- to
-  un ri -- schio,
+   C’è sol -- tan -- to_un
+   ri -- schio,
   un ma -- le
-  da_e -- vi -- ta -- re:
+  da e -- vi -- ta -- re:
   se_il pri -- mo toc -- ca
   l’ul -- ti -- mo,
   u -- nen -- do -- si
   in col -- la -- re.
   % Ritornello finale
-  Dal -- le pre -- mes -- se scen -- de_a
+ Dal -- le pre -- mes -- se scen -- de a
   ter -- ra_il sa -- pe -- re
   co -- me vo -- le -- va -- si
   di -- mo -- stra -- re!
@@ -116,7 +116,7 @@ melodiaVoce = \relative c' {
  d16 d16 d16 bes16 c16 c16 bes16 c16 bes8~bes8 \bar "||" \break
  
   
-  \pageBreak
+  %\pageBreak
   \barNumberCheck #17
   \mark \markup \bold "Platone · Timeo 52a–b"
   c8 c4 r8 bes8 c8 c8 r8 |
@@ -132,11 +132,10 @@ melodiaVoce = \relative c' {
   g8 bes8. aes16 aes8 g8. f8 f8.   |
   g8 g8 g8 g8 g8 g8 g4 \bar "||" \break
   \barNumberCheck #29
-  %\mark \markup \bold "Euclide"
+  \mark \markup \bold "Euclide · Elementi I, Nozione comune 1"
   bes,8 ees f g4 f8 ees r8 |
   ees8 f8 g f4 f8 f8 r8 |
-  f8 f8 g4 f~f |
-  f4 d8 f4. bes,4 \bar "||" %\pageBreak
+  f8~8~g4 f~f | \bar "||" \break
   \barNumberCheck #33
   %\mark \markup \bold "Ritornello"
    g,8 ees'16 d c8 bes16~aes16 aes4 ees'4|
@@ -145,20 +144,18 @@ melodiaVoce = \relative c' {
   g'8 aes8 g4 g4 r4 \bar "||" \break
   \barNumberCheck #37
   %\mark \markup \bold "Strofa 3"
-  c8 ees8 f4 g4 ees4 |
-  c4 aes2 ees4 |
-  ees4 g2 f4 |
-  d8 ees8 f4 d2 | \break
-  c8 ees8 d4 g4 ees4 |
-  aes2 g4 ees4 |
-  ees8 g8 bes4 g2 |
-  d8 ees8 f4 d2 \bar "||" \break
+  c,8 d8 ees8 g8 f8. f8. r8 |
+  ees16 f g8 f8 ees8 d8 d8. d8. |
+  g8 bes8. aes16 aes8 g8 f8 f8 f8   |
+  g16 g8 g8 g8 g8 g8. g8 g8 | \bar "||" \break
+
   \barNumberCheck #45
-  %\mark \markup \bold "Ritornello finale"
-  c8 d8 ees8 g4 f8 ees8 d8 |
-  g4 f8 ees8 g4 bes4 |
-  g4 ees8 f8 g4 ees8 c8 |
-  d8 f8 bes4 f2\fermata \bar "|."
+  %\mark \markup \bold "Ritornello"
+   g,8 ees'16 d c8 bes16~aes16 aes4 ees'4|
+  c8 c d16 ees d8 c4 r4|
+  d8 ees16 f16 ees8 d8 bes4 r4 |
+  g'8 aes8 g4 g4 r4 
+  \fermata \bar "|."
   \barNumberCheck #49
 }
 
@@ -175,16 +172,15 @@ accordi = \chordmode {
   bes1 | ees1 | c1:m | bes1 |
   c1:m | 
   % Bridge
-  c1:m | aes1 | ees1 | bes1 |
+  ees1 | bes1 | bes2 ees2 | 
   % Euclide
-  c1:m | ees1 | c1:m | bes1 |
+  ees1 | aes1 | bes1 | ees1 |
   % Ritornello
-  c1:m | ees1 | c1:m | bes1 |
-  % Strofa 3
-  c1:m | aes1 | ees1 | bes1 |
-  c1:m | aes1 | ees1 | bes1 |
+  bes1 | ees1 | c1:m | bes1 |
+
+ 
   % Ritornello finale
-  c1:m | ees1 | c1:m | bes1 |
+ ees1 | aes1 | bes1 | ees1 |
   \barNumberCheck #49
 }
 
