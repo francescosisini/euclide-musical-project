@@ -234,8 +234,107 @@ arpeggioChitarra = \relative c' {
 
 
 
+% --- ACCOMPAGNAMENTO CHITARRA ---
 
+\markup {
+  \column {
+    \bold "Accompagnamento chitarra"
 
+    \small \italic "Euclide: delicato e rispettoso, privilegiando le corde acute."
+    \small \italic "Dimostrazione: regolare e cadenzata, con bassi marcati."
+    \small \italic "Sentenza: solenne, lasciando risuonare gli accordi."
+    \small \italic "Tolomeo: marziale e imperioso, con pennate discendenti."
+    \small \italic "Risentimento: incalzante, con accenti 3+3+2."
+    \small \italic "Parlato: corde smorzate e silenzio sul quarto movimento."
+    \vspace #0.5
+  }
+}
+
+pennataEuclide = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow~
+  c8 c8\upbow
+  c4\downbow
+}
+
+pennataDimostrazione = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow
+  c4\downbow->
+  c8\downbow c8\upbow
+}
+
+pennataSentenza = {
+  \time 4/4
+  c2\downbow->
+  c2\downbow
+}
+
+pennataTolomeo = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\downbow
+  c4\downbow->
+  c8\downbow c8\downbow
+}
+
+pennataRisentimento = {
+  \time 4/4
+  c8\downbow-> c8\upbow c8\downbow
+  c8\upbow-> c8\downbow c8\upbow
+  c8\downbow-> c8\upbow
+}
+
+pennataParlato = {
+  \time 4/4
+  c8\downbow->-. c8\upbow-.
+  c8\downbow-. c8\upbow-.
+  c8\downbow->-. c8\upbow-.
+  r4
+}
+
+\score {
+  \new RhythmicStaff {
+    \override NoteHead.style = #'slash
+
+    \mark \markup { \small \bold "Euclide" }
+    \pennataEuclide
+    \bar "||"
+
+    \mark \markup { \small \bold "Dimostrazione" }
+    \pennataDimostrazione
+    \bar "||"
+
+    \mark \markup { \small \bold "Sentenza" }
+    \pennataSentenza
+    \bar "||"
+
+    \break
+
+    \mark \markup { \small \bold "Tolomeo" }
+    \pennataTolomeo
+    \bar "||"
+
+    \mark \markup { \small \bold "Risentimento" }
+    \pennataRisentimento
+    \bar "||"
+
+    \mark \markup { \small \bold "Parlato (P.M.)" }
+    \pennataParlato
+    \bar "|."
+   
+  }
+ 
+  \layout {
+    indent = 0
+    line-width = 150\mm
+    ragged-right = ##t
+  }
+}
+
+\pageBreak
 
 
 

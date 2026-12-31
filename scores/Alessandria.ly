@@ -216,9 +216,77 @@ arpeggioChitarra = \relative c' {
   
 }
 
+\markup {
+  \column {
+    \bold "Accompagnamento chitarra"
 
+    \small \italic "Partenza: malinconica e sospesa, con pennate leggere."
+    \small \italic "Viaggio: movimento ternario e ondulatorio, come il mare."
+    \small \italic "Navigazione: energica e incalzante, con accenti 3+3+2."
+    \small \italic "Arrivo: ampio e luminoso, lasciando risuonare gli accordi."
+    \vspace #0.5
+  }
+}
 
+pennataPartenza = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow~
+  c8 c8\upbow
+  c8\downbow-> c8\upbow
+}
 
+pennataViaggio = {
+  \time 4/4
+  \repeat unfold 4 {
+    \tuplet 3/2 {
+      c4\downbow c8\upbow
+    }
+  }
+}
+
+pennataNavigazione = {
+  \time 4/4
+  c8\downbow-> c8\upbow c8\downbow
+  c8\upbow-> c8\downbow c8\upbow
+  c8\downbow-> c8\upbow
+}
+
+pennataArrivo = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow
+  c4\downbow->
+  c8\downbow c8\upbow
+}
+
+\score {
+  \new RhythmicStaff {
+    \override NoteHead.style = #'slash
+
+    \mark \markup { \small \bold "Partenza" }
+    \pennataPartenza
+    \bar "||"
+
+    \mark \markup { \small \bold "Viaggio" }
+    \pennataViaggio
+    \bar "||"
+
+    \mark \markup { \small \bold "Navigazione" }
+    \pennataNavigazione
+    \bar "||"
+
+    \mark \markup { \small \bold "Arrivo" }
+    \pennataArrivo
+    \bar "|."
+  }
+
+  \layout {
+    indent = 0
+    line-width = 150\mm
+    ragged-right = ##t
+  }
+}
 
 
 

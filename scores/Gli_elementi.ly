@@ -184,6 +184,79 @@ accordi = \chordmode {
   \barNumberCheck #49
 }
 
+% --- ACCOMPAGNAMENTO CHITARRA ---
+
+\markup {
+  \column {
+    \bold "Accompagnamento chitarra"
+
+    \small \italic "Ritornello: aperto, luminoso e celebrativo."
+    \small \italic "Strofa: regolare e cadenzata, privilegiando le corde basse."
+    \small \italic "Greco: solenne e misurato, lasciando risuonare gli accordi."
+    \small \italic "Bridge: movimento continuo con accenti 3+3+2."
+    \vspace #0.5
+  }
+}
+
+pennataRitornello = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow~
+  c8 c8\upbow
+  c8\downbow-> c8\upbow
+}
+
+pennataStrofa = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow
+  c4\downbow->
+  c8\downbow c8\upbow
+}
+
+pennataGreco = {
+  \time 4/4
+  c4\downbow->
+  c4\downbow
+  c4\downbow->
+  c4\downbow
+}
+
+pennataBridge = {
+  \time 4/4
+  c8\downbow-> c8\upbow c8\downbow
+  c8\upbow-> c8\downbow c8\upbow
+  c8\downbow-> c8\upbow
+}
+
+\score {
+  \new RhythmicStaff {
+    \override NoteHead.style = #'slash
+
+    \mark \markup { \small \bold "Ritornello" }
+    \pennataRitornello
+    \bar "||"
+
+    \mark \markup { \small \bold "Strofa" }
+    \pennataStrofa
+    \bar "||"
+
+    \mark \markup { \small \bold "Greco" }
+    \pennataGreco
+    \bar "||"
+
+    \mark \markup { \small \bold "Bridge" }
+    \pennataBridge
+    \bar "|."
+  }
+
+  \layout {
+    indent = 0
+    line-width = 150\mm
+    ragged-right = ##t
+  }
+}
+
 \score {
   <<
     \new ChordNames \with {

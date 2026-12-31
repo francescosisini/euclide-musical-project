@@ -278,8 +278,65 @@ arpeggioChitarra = \relative c' {
 
 
 
+\markup {
+  \column {
+    \bold "Accompagnamento chitarra"
+ 
+    \small \italic "Greco: solenne e marcato."
+    \small \italic "Cantato: fluido e progressivamente intenso."
+    \small \italic "Parlato: corde smorzate (palm muting)."
+    \vspace #0.5
+  }
+}
+% --- ACCOMPAGNAMENTO CHITARRA ---
 
+pennataGreco = {
+  \time 4/4
+  c4\downbow->
+  c4\downbow-.
+  c4\downbow->
+  c8\downbow c8\upbow
+}
 
+pennataCantato = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow
+  c8\downbow-> c8\upbow
+  c8\downbow c8\upbow
+}
+
+pennataParlato = {
+  \time 4/4
+  c4\downbow-.
+  c4\downbow-.
+  c4\downbow-.
+  c4\downbow-.
+}
+
+\score {
+  \new RhythmicStaff {
+    \override NoteHead.style = #'slash
+
+    \mark \markup { \small \bold "Greco" }
+    \pennataGreco
+    \bar "||"
+
+    \mark \markup { \small \bold "Cantato" }
+    \pennataCantato
+    \bar "||"
+
+    \mark \markup { \small \bold "Parlato (P.M.)" }
+    \pennataParlato
+    \bar "|."
+  }
+
+  \layout {
+    indent = 0
+    line-width = 150\mm
+    ragged-right = ##t
+  }
+}
 
 
 

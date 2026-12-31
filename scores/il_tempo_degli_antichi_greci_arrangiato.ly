@@ -13,7 +13,7 @@
  title = "Il tempo degli antichi greci"
  % subtitle = "Euclide"
   composer = "Franceso Sisini"
-  arranger = "Valentina Sisini, Matteo Braiato"
+ 
   tagline = \markup {
     
     \center-column {
@@ -329,6 +329,64 @@ arpa = \relative c' {
 
 
 
+% --- ACCOMPAGNAMENTO CHITARRA ---
+\markup {
+  \column {
+    \bold "Accompagnamento chitarra"
+
+    \small \italic "Strofa: regolare e cadenzata, privilegiando le corde basse."
+    \small \italic "Ritornello: aperto e incisivo, lasciando risuonare gli accordi."
+    \small \italic "Mediterranea: movimento continuo con accenti 3+3+2."
+    \vspace #0.5
+  }
+}
+
+pennataStrofa = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow
+  c4\downbow->
+  c8\downbow c8\upbow
+}
+
+pennataRitornello = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow~
+  c8 c8\upbow
+  c8\downbow-> c8\upbow
+}
+
+pennataMediterranea = {
+  \time 4/4
+  c8\downbow-> c8\upbow c8\downbow
+  c8\upbow-> c8\downbow c8\upbow
+  c8\downbow-> c8\upbow
+}
+
+\score {
+  \new RhythmicStaff {
+    \override NoteHead.style = #'slash
+
+    \mark \markup { \small \bold "Strofa" }
+    \pennataStrofa
+    \bar "||"
+
+    \mark \markup { \small \bold "Ritornello" }
+    \pennataRitornello
+    \bar "||"
+
+    \mark \markup { \small \bold "Mediterranea (3+3+2)" }
+    \pennataMediterranea
+    \bar "|."
+  }
+
+  \layout {
+    indent = 0
+    line-width = 150\mm
+    ragged-right = ##t
+  }
+}
 
 
 

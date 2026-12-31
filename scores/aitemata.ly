@@ -191,6 +191,75 @@ accordi = \chordmode {
   g2. |
 }
 
+% --- ACCOMPAGNAMENTO CHITARRA ---
+
+\markup {
+  \column {
+    \bold "Accompagnamento chitarra"
+
+    \small \italic "Strofa: andamento di valzer, leggero e ironico."
+    \small \italic "Ritornello: incisivo e provocatorio, con accenti marcati."
+    \small \italic "Bridge: sincopato e sospeso, lasciando risuonare gli accordi."
+    \small \italic "Invocazione: movimento continuo con accenti 3+3."
+    \vspace #0.5
+  }
+}
+
+pennataStrofa = {
+  \time 3/4
+  c4\downbow->
+  c8\downbow c8\upbow
+  c8\downbow c8\upbow
+}
+
+pennataRitornello = {
+  \time 3/4
+  c8\downbow-> c8\upbow
+  c4\downbow
+  c4\downbow->-.
+}
+
+pennataBridge = {
+  \time 3/4
+  c4\downbow->
+  c8\downbow c8\upbow~
+  c8 c8\upbow
+}
+
+pennataInvocazione = {
+  \time 3/4
+  c8\downbow-> c8\upbow c8\downbow
+  c8\upbow-> c8\downbow c8\upbow
+}
+
+\score {
+  \new RhythmicStaff {
+    \override NoteHead.style = #'slash
+
+    \mark \markup { \small \bold "Strofa" }
+    \pennataStrofa
+    \bar "||"
+
+    \mark \markup { \small \bold "Ritornello" }
+    \pennataRitornello
+    \bar "||"
+
+    \mark \markup { \small \bold "Bridge" }
+    \pennataBridge
+    \bar "||"
+
+    \mark \markup { \small \bold "Invocazione" }
+    \pennataInvocazione
+    \bar "|."
+  }
+
+  \layout {
+    indent = 0
+    line-width = 150\mm
+    ragged-right = ##t
+  }
+}
+
 \score {
   <<
     \new ChordNames { \accordi }

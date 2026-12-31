@@ -51,6 +51,8 @@ license = \markup {
   }
 }
 \paper {
+  ragged-bottom = ##t
+  ragged-last-bottom = ##t
   #(define fonts
     (set-global-fonts
       #:music "emmentaler"
@@ -220,7 +222,103 @@ arpeggioChitarra = \relative c' {
 
 }
 
+% --- ACCOMPAGNAMENTO CHITARRA ---
 
+\markup {
+  \column {
+    \bold "Accompagnamento chitarra"
+
+    \small \italic "Congedo: intimo e sospeso, con bassi profondi e risonanti."
+    \small \italic "Semina: regolare e delicato, senza interrompere il canto."
+    \small \italic "Visione: fluido e luminoso, con movimento sincopato."
+    \small \italic "Superamento: crescendo con accenti 3+3+2."
+    \small \italic "Epitaffio: solenne, riducendo progressivamente il movimento."
+    \small \italic "Finale: lasciare estinguere naturalmente il suono."
+    \vspace #0.5
+  }
+}
+
+pennataCongedo = {
+  \time 4/4
+  c4.\downbow->
+  c8\upbow
+  c4.\downbow->
+  c8\upbow
+}
+
+pennataSemina = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow
+  c4\downbow->
+  c8\downbow c8\upbow
+}
+
+pennataVisione = {
+  \time 4/4
+  c4\downbow->
+  c8\downbow c8\upbow~
+  c8 c8\upbow
+  c8\downbow-> c8\upbow
+}
+
+pennataSuperamento = {
+  \time 4/4
+  c8\downbow-> c8\upbow c8\downbow
+  c8\upbow-> c8\downbow c8\upbow
+  c8\downbow-> c8\upbow
+}
+
+pennataEpitaffio = {
+  \time 4/4
+  c2\downbow->
+  c2\downbow
+}
+
+pennataFinale = {
+  \time 4/4
+  c1\downbow\fermata
+}
+
+\score {
+  \new RhythmicStaff {
+    \override NoteHead.style = #'slash
+
+    \mark \markup { \small \bold "Congedo" }
+    \pennataCongedo
+    \bar "||"
+
+    \mark \markup { \small \bold "Semina" }
+    \pennataSemina
+    \bar "||"
+
+    \mark \markup { \small \bold "Visione" }
+    \pennataVisione
+    \bar "||"
+
+    \break
+
+    \mark \markup { \small \bold "Superamento" }
+    \pennataSuperamento
+    \bar "||"
+
+    \mark \markup { \small \bold "Epitaffio" }
+    \pennataEpitaffio
+    \bar "||"
+
+    \mark \markup { \small \bold "Finale" }
+    \pennataFinale
+    \bar "|."
+  }
+
+  \layout {
+    indent = 0
+    line-width = 150\mm
+    ragged-right = ##t
+  }
+}
+
+\pageBreak
 
 
 
