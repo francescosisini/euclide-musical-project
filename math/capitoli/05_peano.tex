@@ -1,0 +1,148 @@
+\chapter{Gli assiomi di Peano}
+Nel 1889 Giuseppe Peano pubblicò gli \emph{Arithmetices principia}. Come Euclide aveva organizzato la geometria a partire da postulati, Peano organizzò l'aritmetica a partire da pochi principi fondamentali. Adottiamo una formulazione moderna con zero.
+
+\section{I numeri naturali e il successore}
+Esiste un insieme $\mathbb N$ e valgono i seguenti assiomi:
+\begin{enumerate}
+\item $0\in\mathbb N$.
+\item Esiste una funzione successore $S:\mathbb N\to\mathbb N$.
+\item $\forall n\in\mathbb N,\ S(n)\ne 0$.
+\item $\forall a,b\in\mathbb N,\ S(a)=S(b)\Rightarrow a=b$ (iniettività).
+\item Se $A\subseteq\mathbb N$, $0\in A$ e $\forall n\in A,\ S(n)\in A$, allora $A=\mathbb N$ (induzione).
+\end{enumerate}
+I simboli usuali sono abbreviazioni:
+\[1:=S(0),\quad 2:=S(1),\quad 3:=S(2),\quad 4:=S(3),\quad 5:=S(4).\]
+Non stiamo ancora usando l'addizione: il successore è un concetto primitivo.
+
+\subsection*{Esempi di uso degli assiomi}
+\textbf{Esempio 1.} $2\ne0$, perché $2=S(1)$ e zero non è successore di alcun naturale (assioma 3).
+
+\textbf{Esempio 2.} Dimostriamo che $2\ne3$. Se fossero uguali, avremmo
+\[S(1)=S(2)\Rightarrow 1=2\Rightarrow S(0)=S(1)\Rightarrow 0=1.\]
+Abbiamo applicato due volte l'assioma 4. Ma $1=S(0)$ non può essere zero per l'assioma 3. L'ipotesi è dunque falsa.
+
+\textbf{Esempio 3.} Se $S(S(a))=S(S(3))$, l'iniettività permette di eliminare un successore alla volta, ottenendo $S(a)=S(3)$ e infine $a=3$.
+
+\section{L'addizione}
+Gli assiomi non contengono ancora le operazioni. Introduciamo l'addizione mediante due regole ricorsive, per ogni $a,b\in\mathbb N$:
+\begin{align}
+a+0&=a,\label{pea:add0}\\
+a+S(b)&=S(a+b).\label{pea:adds}
+\end{align}
+La prima regola termina il calcolo; la seconda riconduce il calcolo a un secondo addendo più piccolo. Le definizioni ricorsive sui naturali sono giustificate dal teorema di ricorsione, che qui non dimostriamo.
+
+\subsection*{Calcoliamo con le definizioni}
+\textbf{Esempio 4.} Calcoliamo $2+1$.
+\begin{align*}
+2+1&=2+S(0) &&\text{definizione di 1}\\
+&=S(2+0) &&\text{regola \eqref{pea:adds}}\\
+&=S(2) &&\text{regola \eqref{pea:add0}}\\
+&=3. &&\text{definizione di 3}
+\end{align*}
+\textbf{Esempio 5.} Calcoliamo $2+3$.
+\begin{align*}
+2+3&=S(2+2)\\
+&=S(S(2+1))\\
+&=S(S(S(2+0)))\\
+&=S(S(S(2)))=5.
+\end{align*}
+\textbf{Esempio 6.} Calcoliamo $3+2$ senza supporre la commutatività.
+\[3+2=S(3+1)=S(S(3+0))=S(S(3))=5.\]
+I due risultati coincidono, ma questo non dimostra ancora che l'addizione sia sempre commutativa.
+
+\textbf{Esempio 7.} Calcoliamo $0+3$.
+\[0+3=S(0+2)=S(S(0+1))=S(S(S(0+0)))=3.\]
+\textbf{Esempio 8.} Per un naturale qualsiasi $a$,
+\[a+1=a+S(0)=S(a+0)=S(a).\]
+Ora possiamo interpretare il successore come l'operazione di aggiungere uno, senza averlo presupposto nella sua definizione.
+
+\section{Il principio di induzione}
+Per dimostrare che una proprietà $P(n)$ vale per ogni naturale, basta dimostrare:
+\begin{enumerate}
+\item $P(0)$ (base dell'induzione);
+\item $\forall n\in\mathbb N,\ P(n)\Rightarrow P(S(n))$ (passo induttivo).
+\end{enumerate}
+Infatti l'insieme dei naturali per cui vale $P$ soddisfa l'assioma 5.
+
+\textbf{Esempio 9.} Dimostriamo $0+n=n$ per ogni naturale $n$.
+
+Base: $0+0=0$ per la regola \eqref{pea:add0}.
+
+Passo: supponiamo $0+n=n$. Allora
+\[0+S(n)=S(0+n)=S(n).\]
+Per induzione, $0+n=n$ per ogni $n$. Zero è dunque elemento neutro dell'addizione sia a destra sia a sinistra.
+
+\textbf{Esempio 10.} Dimostriamo $S(a)+b=S(a+b)$, fissando $a$ e procedendo per induzione su $b$.
+
+Base: $S(a)+0=S(a)=S(a+0)$.
+
+Passo: supponiamo $S(a)+b=S(a+b)$. Allora
+\[S(a)+S(b)=S(S(a)+b)=S(S(a+b))=S(a+S(b)).\]
+La proprietà vale quindi per ogni $b$.
+
+\textbf{Esempio 11.} Dimostriamo la proprietà commutativa $a+b=b+a$, fissando $a$ e procedendo per induzione su $b$.
+
+Base: $a+0=a=0+a$, per l'esempio 9.
+
+Passo: supponiamo $a+b=b+a$. Allora
+\[a+S(b)=S(a+b)=S(b+a)=S(b)+a,\]
+dove l'ultima uguaglianza segue dall'esempio 10. Abbiamo così dimostrato la commutatività per tutti i naturali.
+
+\section{La moltiplicazione}
+Definiamo ricorsivamente, per ogni $a,b\in\mathbb N$:
+\begin{align}
+a\cdot0&=0,\label{pea:mul0}\\
+a\cdot S(b)&=a\cdot b+a.\label{pea:muls}
+\end{align}
+\textbf{Esempio 12.} $4\cdot1=4\cdot0+4=0+4=4$.
+
+\textbf{Esempio 13.} Calcoliamo $2\cdot3$.
+\begin{align*}
+2\cdot3&=2\cdot2+2\\
+&=(2\cdot1+2)+2\\
+&=((2\cdot0+2)+2)+2\\
+&=((0+2)+2)+2\\
+&=(2+2)+2=4+2=6.
+\end{align*}
+\textbf{Esempio 14.} Calcoliamo $3\cdot2$.
+\[3\cdot2=3\cdot1+3=(3\cdot0+3)+3=3+3=6.\]
+\textbf{Esempio 15.} Calcoliamo $0\cdot3$.
+\[0\cdot3=0\cdot2+0=(0\cdot1+0)+0=((0\cdot0+0)+0)+0=0.\]
+\textbf{Esempio 16.} Dimostriamo $0\cdot n=0$ per induzione.
+
+Base: $0\cdot0=0$. Passo: se $0\cdot n=0$, allora
+\[0\cdot S(n)=0\cdot n+0=0+0=0.\]
+Zero è dunque elemento assorbente della moltiplicazione.
+
+\section{L'ordinamento e la sottrazione}
+Definiamo $a\le b$ se esiste $c\in\mathbb N$ tale che $a+c=b$. Scriviamo $a<b$ quando $a\le b$ e $a\ne b$.
+
+\textbf{Esempio 17.} $2\le5$ perché $2+3=5$. Il numero 3 è un testimone dell'esistenza richiesta dalla definizione.
+
+\textbf{Esempio 18.} $4\le4$ perché $4+0=4$.
+
+\textbf{Esempio 19.} Non esiste un naturale $c$ tale che $2+c=0$. Infatti per $c=0$ il risultato è 2; se $c=S(k)$ il risultato è $S(2+k)$, che non è zero. Ogni naturale diverso da zero è un successore: ciò segue dall'induzione applicata all'insieme formato da zero e da tutti i successori.
+
+La sottrazione $b-a$ cerca il naturale $c$ tale che $a+c=b$. Non è sempre possibile in $\mathbb N$: l'esempio precedente mostra che $0-2$ non ha soluzione naturale. Questa limitazione motiverà la costruzione dei numeri interi.
+
+\section{Dagli assiomi all'aritmetica moderna}
+Le proprietà usuali delle operazioni non sono tutte assiomi: molte sono teoremi ottenuti dalle definizioni ricorsive e dall'induzione. Abbiamo già dimostrato la neutralità dello zero per l'addizione, la commutatività dell'addizione e la proprietà assorbente dello zero per la moltiplicazione. Si possono dimostrare anche le seguenti proprietà, che enunciamo senza dimostrazione:
+\begin{align*}
+(a+b)+c&=a+(b+c) &&\text{associatività dell'addizione},\\
+a\cdot b&=b\cdot a &&\text{commutatività della moltiplicazione},\\
+(a\cdot b)\cdot c&=a\cdot(b\cdot c) &&\text{associatività della moltiplicazione},\\
+a\cdot(b+c)&=a\cdot b+a\cdot c &&\text{distributività},\\
+1\cdot a&=a\cdot1=a &&\text{elemento neutro della moltiplicazione}.
+\end{align*}
+\section{Esercizi}
+\begin{enumerate}
+\item Scrivere 4 e 6 usando soltanto $0$ e $S$.
+\item Dimostrare che $3\ne5$ usando gli assiomi 3 e 4.
+\item Risolvere $S(S(x))=S(S(2))$ usando l'iniettività.
+\item Calcolare $1+4$, $4+2$, $0+5$ usando le regole ricorsive.
+\item Calcolare $3\cdot3$, $4\cdot2$, $2\cdot4$ usando le definizioni, senza invocare la commutatività.
+\item Dimostrare per induzione che $1\cdot n=n$, usando $a+1=S(a)$.
+\item Dimostrare per induzione che $n+2=S(S(n))$ oppure ricavarlo direttamente dalle regole dell'addizione.
+\item Trovare un testimone per $3\le7$ e per $0\le4$.
+\item Spiegare perché $0-1$ non è definita nei naturali.
+\end{enumerate}

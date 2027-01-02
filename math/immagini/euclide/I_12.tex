@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.85,line width=0.65pt,every node/.style={font=\small}]
+\def\gr#1{{\fontencoding{LGR}\selectfont #1}}
+\coordinate (A) at (-3,0);
+\coordinate (B) at (3,0);
+\coordinate (G) at (0,2);
+\coordinate (D) at (0,-1);
+\coordinate (E) at (-2.236,0);
+\coordinate (Z) at (2.236,0);
+\coordinate (H) at (0,0);
+\draw (A)--(B);
+\draw (G)--(H);
+\draw[thin] (G)--(E);
+\draw[thin] (G)--(Z);
+\draw[gray!65,thin] (G) circle (3);
+
+\node[left] at (A) {\gr{A}};
+\node[right] at (B) {\gr{B}};
+\node[above] at (G) {\gr{G}};
+\node[below] at (D) {\gr{D}};
+\node[below left] at (E) {\gr{E}};
+\node[below right] at (Z) {\gr{Z}};
+\node[below right] at (H) {\gr{H}};
+\end{tikzpicture}

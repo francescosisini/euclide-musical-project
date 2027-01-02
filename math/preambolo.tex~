@@ -1,0 +1,11 @@
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=25mm}
+\title{Matematica\\\large Dalla geografia agli assiomi}
+\author{Francesco Sisini\\Classe 1ª P}
+\date{Anno scolastico 2026/2027}
+\newcommand{\prop}[2]{\subsection*{Proposizione I.#1}#2\par\medskip}
+\usepackage{graphicx}
+\graphicspath{{immagini/}}

@@ -1,0 +1,107 @@
+\chapter{Insiemi, relazioni e classi di equivalenza}
+\section{Il linguaggio della matematica}
+La matematica utilizza simboli per esprimere in modo preciso e sintetico concetti e ragionamenti. Ogni formula può essere letta come una frase: impariamo quindi a tradurre dal linguaggio simbolico alla lingua italiana e viceversa. Le lettere $a,b,x,y$ indicano oggetti, mentre $A,B$ indicano spesso insiemi, cioè collezioni di oggetti.
+
+\subsection*{I simboli degli insiemi}
+\begin{center}
+\begin{tabular}{cll}
+\textbf{Simbolo} & \textbf{Si legge} & \textbf{Esempio} \\\hline
+$\in$ & appartiene a & $2\in\{1,2,3\}$ \\
+$\notin$ & non appartiene a & $4\notin\{1,2,3\}$ \\
+$\subseteq$ & è sottoinsieme di & $\{1,2\}\subseteq\{1,2,3\}$ \\
+$\varnothing$ & insieme vuoto & $\{1\}\cap\{2\}=\varnothing$ \\
+$\cup$ & unione & $\{1\}\cup\{2\}=\{1,2\}$ \\
+$\cap$ & intersezione & $\{1,2\}\cap\{2,3\}=\{2\}$ \\
+$\setminus$ & differenza & $\{1,2\}\setminus\{2\}=\{1\}$ \\
+$\mid$ & tale che & $\{x\in A\mid x>2\}$ \\
+$\times$ & prodotto cartesiano & $A\times B$ \\
+\end{tabular}
+\end{center}
+Le parentesi graffe delimitano un insieme; le parentesi tonde possono indicare una coppia ordinata. Attenzione: $2\in A$ riguarda un elemento, mentre $\{2\}\subseteq A$ riguarda un insieme.
+
+\subsection*{I quantificatori}
+I quantificatori precisano a quanti oggetti si riferisce una proprietà. Sia $A=\{1,2,3\}$.
+\begin{description}
+\item[$\forall$ (per ogni).] $\forall x\in A,\ x<4$: ogni elemento di $A$ è minore di quattro.
+\item[$\exists$ (esiste).] $\exists x\in A:\ x>2$: esiste almeno un elemento di $A$ maggiore di due.
+\item[$\exists!$ (esiste uno e un solo).] $\exists! x\in A:\ x>2$: esiste esattamente un elemento di $A$ maggiore di due.
+\end{description}
+\subsection*{I connettivi logici}
+Indichiamo con $P$ e $Q$ due proposizioni, cioè affermazioni che possono essere vere oppure false.
+\begin{center}
+\begin{tabular}{cl}
+\textbf{Scrittura} & \textbf{Significato} \\\hline
+$\neg P$ & non $P$ (negazione) \\
+$P\land Q$ & $P$ e $Q$ (entrambe vere) \\
+$P\lor Q$ & $P$ oppure $Q$ (almeno una vera) \\
+$P\Rightarrow Q$ & se $P$, allora $Q$ \\
+$P\Leftrightarrow Q$ & $P$ se e solo se $Q$ \\
+\end{tabular}
+\end{center}
+Nell'implicazione $P\Rightarrow Q$, $P$ è l'ipotesi e $Q$ la tesi. Non è detto che valga anche l'implicazione inversa. Ad esempio, se un triangolo è equilatero, allora è isoscele (ha almeno due lati uguali), ma non necessariamente viceversa. La doppia implicazione richiede invece che valgano entrambi i versi.
+
+\subsection*{Leggere una formula completa}
+Consideriamo la scrittura
+\[ A\subseteq B\quad\Leftrightarrow\quad \forall x\in A,\ x\in B. \]
+Si legge: «$A$ è sottoinsieme di $B$ se e solo se ogni elemento di $A$ appartiene anche a $B$». Analogamente,
+\[ \neg(\forall x\in A,\ P(x))\quad\Leftrightarrow\quad \exists x\in A:\ \neg P(x). \]
+Negare che tutti gli elementi possiedano una proprietà significa affermare che almeno uno non la possiede. Qui $P(x)$ indica una proprietà dell'elemento $x$.
+
+Questi simboli saranno utilizzati per definire gli insiemi, le relazioni e, successivamente, gli assiomi dell'aritmetica.
+\newpage
+\section{Gli insiemi}
+Un insieme è una collezione di oggetti, detti \emph{elementi}, per i quali sia stabilito il criterio di appartenenza. Possiamo descriverlo elencando gli elementi, ad esempio $A=\{1,2,3\}$, oppure indicando una proprietà che li caratterizza. L'ordine degli elementi e le ripetizioni non modificano l'insieme.
+
+Scriviamo $x\in A$ se $x$ appartiene ad $A$, e $x\notin A$ in caso contrario. L'insieme privo di elementi è detto insieme vuoto e si indica con $\varnothing$.
+
+Un insieme $A$ è sottoinsieme di $B$, e scriviamo $A\subseteq B$, se ogni elemento di $A$ appartiene anche a $B$. Due insiemi sono uguali se hanno gli stessi elementi, ossia se ciascuno è sottoinsieme dell'altro.
+\subsection*{Operazioni tra insiemi}
+\begin{itemize}
+\item Unione: $A\cup B=\{x\mid x\in A\text{ oppure }x\in B\}$.
+\item Intersezione: $A\cap B=\{x\mid x\in A\text{ e }x\in B\}$.
+\item Differenza: $A\setminus B=\{x\in A\mid x\notin B\}$.
+\end{itemize}
+Per esempio, se $A=\{1,2,3\}$ e $B=\{2,3,4\}$, allora $A\cup B=\{1,2,3,4\}$, $A\cap B=\{2,3\}$ e $A\setminus B=\{1\}$.
+\subsection*{Il prodotto cartesiano}
+Una coppia ordinata $(a,b)$ distingue il primo elemento dal secondo. Il prodotto cartesiano di due insiemi è l'insieme di tutte le coppie ordinate ottenute scegliendo il primo elemento in $A$ e il secondo in $B$:
+\[ A\times B=\{(a,b)\mid a\in A,\ b\in B\}. \]
+Ad esempio, se $A=\{1,2\}$ e $B=\{a,b\}$, allora
+\[ A\times B=\{(1,a),(1,b),(2,a),(2,b)\}. \]
+Il prodotto cartesiano sarà lo strumento fondamentale per costruire nuovi insiemi numerici a partire da quelli già conosciuti.
+\newpage
+\section{Le relazioni}
+Una relazione binaria $R$ da $A$ a $B$ è un sottoinsieme del prodotto cartesiano $A\times B$. Scriviamo $aRb$ quando $(a,b)\in R$. Una relazione su $A$ è invece un sottoinsieme di $A\times A$.
+
+Per esempio, sull'insieme $A=\{1,2,3\}$, la relazione ``minore di'' è rappresentata dalle coppie $(1,2),(1,3),(2,3)$.
+\subsection*{Proprietà delle relazioni su un insieme}
+Le proprietà seguenti devono valere per tutti gli elementi $a,b,c$ dell'insieme considerato.
+\begin{description}
+\item[Riflessiva.] $aRa$. Ogni elemento è in relazione con se stesso.
+\item[Simmetrica.] $aRb\Rightarrow bRa$. La relazione vale anche scambiando gli elementi.
+\item[Antisimmetrica.] $(aRb\text{ e }bRa)\Rightarrow a=b$. Due elementi distinti non possono essere in relazione in entrambi i versi.
+\item[Transitiva.] $(aRb\text{ e }bRc)\Rightarrow aRc$. La relazione si trasmette attraverso un elemento intermedio.
+\end{description}
+Una relazione è \emph{irriflessiva} se nessun elemento è in relazione con se stesso. L'antisimmetria non è la negazione della simmetria: l'uguaglianza, per esempio, possiede entrambe le proprietà.
+\subsection*{Relazioni d'ordine}
+Una relazione riflessiva, antisimmetrica e transitiva è detta relazione d'ordine (non stretto). Se ogni coppia di elementi è confrontabile, l'ordine è totale. La relazione $\leq$ sui numeri è un ordine totale; l'inclusione tra sottoinsiemi è un ordine che in generale non è totale.
+\subsection*{Le funzioni}
+Una funzione $f:A\to B$ è una relazione che associa a ogni elemento di $A$ uno e un solo elemento di $B$, indicato con $f(a)$. Gli insiemi $A$ e $B$ sono detti dominio e codominio. La funzione è iniettiva se $f(a)=f(b)$ implica $a=b$. È suriettiva se ogni elemento del codominio è immagine di almeno un elemento del dominio; è biiettiva se è entrambe le cose. Nel prossimo capitolo incontreremo la funzione successore.
+\newpage
+\section{Relazioni e classi di equivalenza}
+Una relazione su un insieme $A$ è detta \emph{relazione di equivalenza} se è riflessiva, simmetrica e transitiva. La indichiamo spesso con il simbolo $\sim$.
+\subsection*{Un esempio dalla geometria}
+Consideriamo l'insieme dei triangoli del piano e la relazione di congruenza. Ogni triangolo è congruente a se stesso; se un triangolo è congruente a un secondo, vale anche il viceversa; se due triangoli sono congruenti a uno stesso triangolo, sono congruenti tra loro. La congruenza è dunque una relazione di equivalenza.
+
+Ricordando le proposizioni I.7 e I.8 di Euclide, tutti i triangoli aventi le medesime tre lunghezze dei lati appartengono alla stessa classe, indipendentemente dalla loro posizione e dal loro orientamento.
+\subsection*{Classi di equivalenza e partizioni}
+La classe di equivalenza di un elemento $a\in A$ è l'insieme di tutti gli elementi equivalenti ad $a$:
+\[ [a]=\{x\in A\mid x\sim a\}. \]
+L'elemento $a$ è detto rappresentante della classe. Ogni elemento della classe può essere scelto come suo rappresentante. Due classi di equivalenza sono uguali oppure disgiunte; ogni elemento di $A$ appartiene a una e una sola classe.
+
+Una \emph{partizione} di un insieme è una famiglia di sottoinsiemi non vuoti, a due a due disgiunti, la cui unione è l'intero insieme. Le classi di equivalenza formano quindi una partizione.
+\subsection*{L'insieme quoziente}
+L'insieme delle classi di equivalenza si chiama insieme quoziente:
+\[ A/{\sim}=\{[a]\mid a\in A\}. \]
+Ad esempio, nell'insieme $A=\{1,2,3,4,5,6\}$ consideriamo equivalenti due numeri quando hanno la stessa parità. Otteniamo due classi, $[1]=\{1,3,5\}$ e $[2]=\{2,4,6\}$, e dunque $A/{\sim}=\{[1],[2]\}$.
+
+\noindent\textbf{Perché ci interessa?} Un insieme quoziente permette di trattare come un unico oggetto elementi differenti ma equivalenti rispetto a una proprietà. Utilizzeremo questa idea per costruire i numeri interi e razionali mediante classi di coppie ordinate.

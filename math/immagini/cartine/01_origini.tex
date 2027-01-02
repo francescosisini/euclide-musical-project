@@ -1,0 +1,33 @@
+\begin{tikzpicture}[x=0.52cm,y=0.65cm,font=\scriptsize,
+  costa/.style={black,line width=1.2pt},
+  fiume/.style={black,line width=0.7pt},
+  richiamo/.style={gray!75!black,line width=0.5pt,dashed},
+  reticolo/.style={gray!25,line width=0.2pt},
+  cornice/.style={black,line width=0.4pt}]
+\draw[step=2,reticolo] (0,0) grid (26,16);
+\begin{scope}
+\clip (0,0) rectangle (26,16);
+\draw[costa] (-30.00,13.00) -- (-29.00,14.00) -- (-25.00,14.00) -- (-24.00,16.00) -- (-21.00,19.00) -- (-19.00,20.00) -- (-16.00,21.00) -- (-14.00,21.00) -- (-12.00,19.00) -- (-9.00,17.00) -- (-8.00,15.00) -- (-7.00,17.00) -- (-9.00,19.00) -- (-11.00,22.00) -- (-10.00,22.00) -- (-8.00,20.00) -- (-5.00,18.00) -- (-4.00,16.00) -- (-2.00,15.00) -- (-1.00,15.00) -- (0.00,17.00) -- (2.00,18.00) -- (5.00,18.00) -- (3.00,17.00) -- (2.00,15.00) -- (3.00,13.00) -- (6.00,13.00) -- (9.00,13.00) -- (11.00,13.00) -- (12.00,12.00) -- (11.00,10.00) -- (10.00,8.00);
+\draw[costa] (-30.00,12.00) -- (-26.00,12.00) -- (-21.00,14.00) -- (-16.00,14.00) -- (-14.00,14.00) -- (-13.00,11.00) -- (-9.00,9.00) -- (-4.00,9.00) -- (-1.00,9.00) -- (1.00,8.00) -- (5.00,8.00) -- (7.00,8.50) -- (10.00,8.00);
+\draw[costa] (10.00,8.00) -- (11.00,7.00) -- (11.00,5.00) -- (10.00,4.00) -- (9.00,5.00) -- (8.00,7.00) -- (7.00,7.00);
+\draw[fiume] (7.00,8.00) -- (7.00,6.00) -- (7.00,4.00) -- (8.00,2.00) -- (8.00,0.00);
+\draw[fiume] (15.00,15.00) -- (16.00,13.00) -- (19.00,12.00) -- (21.00,9.00) -- (23.00,7.00);
+\draw[fiume] (19.00,15.00) -- (20.00,13.00) -- (20.00,11.00) -- (22.00,9.00) -- (23.00,7.00);
+\draw[fiume] (23.00,7.00) -- (25.00,6.00) -- (26.00,4.00);
+\end{scope}
+\fill (7.20,7.00) circle (1.3pt);
+\draw[richiamo] (7.20,7.00) -- (6.20,6.20) node[anchor=east,fill=white,inner sep=1pt,align=left] {Menfi};
+\fill (8.60,2.70) circle (1.3pt);
+\draw[richiamo] (8.60,2.70) -- (9.60,2.20) node[anchor=west,fill=white,inner sep=1pt,align=left] {Tebe};
+\fill (20.40,9.50) circle (1.3pt);
+\draw[richiamo] (20.40,9.50) -- (19.40,8.50) node[anchor=east,fill=white,inner sep=1pt,align=left] {Babilonia};
+\fill (22.10,8.00) circle (1.3pt);
+\draw[richiamo] (22.10,8.00) -- (23.10,7.50) node[anchor=west,fill=white,inner sep=1pt,align=left] {Ur};
+\node[gray!75!black,align=center] at (4.00,11.00) {Mediterraneo};
+\node[gray!75!black,align=center] at (4.00,4.00) {Egitto};
+\node[gray!75!black,align=center] at (16.00,11.00) {Mesopotamia};
+\node[gray!75!black,align=center] at (6.00,1.00) {Nilo};
+\node[gray!75!black,align=center] at (15.00,14.00) {Eufrate};
+\node[gray!75!black,align=center] at (22.00,14.00) {Tigri};
+\draw[cornice] (0,0) rectangle (26,16);
+\end{tikzpicture}

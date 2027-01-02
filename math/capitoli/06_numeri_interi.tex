@@ -1,0 +1,81 @@
+\chapter{L'opposto e le classi di equivalenza}
+Una relazione di equivalenza è riflessiva, simmetrica e transitiva. Su $\mathbb N\times\mathbb N$ poniamo
+\[(a,b)\sim(c,d)\iff a+d=b+c.\]
+\[\mathbb Z=(\mathbb N\times\mathbb N)/\sim.\]
+Il naturale $a$ è rappresentato da $[(a,0)]$. Lo zero è $[(0,0)]$ e l'opposto di $[(a,b)]$ è $[(b,a)]$.
+\[[(a,b)]+[(c,d)]=[(a+c,b+d)].\]
+\[[(a,b)]\cdot[(c,d)]=[(ac+bd,ad+bc)].\]
+L'ordinamento è dato da $[(a,b)]\le[(c,d)]$ se $a+d\le b+c$.
+
+\section{Perché valgono le regole dei segni?}
+Le regole dei segni della moltiplicazione non sono nuove convenzioni:
+sono conseguenze della proprietà distributiva, della proprietà commutativa
+ e dell'esistenza e unicità dell'opposto. Queste proprietà valgono per
+le operazioni sugli interi definite sopra.
+
+\subsection*{Il prodotto per zero}
+Per ogni $a\in\mathbb Z$, dalla proprietà distributiva segue che
+\[
+a\cdot0=a\cdot(0+0)=a\cdot0+a\cdot0.
+\]
+Sommando a entrambi i membri l'opposto di $a\cdot0$, otteniamo
+\[\boxed{a\cdot0=0.}\]
+
+\subsection*{Positivo per negativo}
+Sappiamo che $3+(-3)=0$. Moltiplichiamo entrambi i membri per $6$:
+\begin{align*}
+6\cdot[3+(-3)]&=6\cdot0\\
+6\cdot3+6\cdot(-3)&=0\\
+18+6\cdot(-3)&=0.
+\end{align*}
+L'unico numero che, sommato a $18$, dà zero è il suo opposto.
+Dunque
+\[\boxed{6\cdot(-3)=-18.}\]
+
+\subsection*{Negativo per positivo}
+Per la proprietà commutativa e applicando il ragionamento precedente
+con i fattori scambiati,
+\[\boxed{(-6)\cdot3=3\cdot(-6)=-18.}\]
+
+\subsection*{Negativo per negativo}
+Moltiplichiamo ora entrambi i membri di $3+(-3)=0$ per $-6$:
+\begin{align*}
+(-6)\cdot[3+(-3)]&=(-6)\cdot0\\
+(-6)\cdot3+(-6)\cdot(-3)&=0\\
+-18+(-6)\cdot(-3)&=0.
+\end{align*}
+Il prodotto cercato è dunque l'opposto di $-18$, cioè $18$:
+\[\boxed{(-6)\cdot(-3)=18.}\]
+
+\subsection*{La dimostrazione generale}
+Siano $a,b\in\mathbb Z$. Poiché $b+(-b)=0$, abbiamo
+\[
+a\cdot b+a\cdot(-b)=a\cdot[b+(-b)]=0.
+\]
+Per l'unicità dell'opposto e per la commutatività segue che
+\[
+a\cdot(-b)=-(ab),\qquad (-a)\cdot b=-(ab).
+\]
+Applicando la prima identità con $-a$ al posto di $a$ otteniamo
+\[
+(-a)\cdot(-b)=-[(-a)\cdot b]=-[-(ab)]=ab.
+\]
+L'ultimo passaggio usa il fatto che l'opposto dell'opposto è il numero stesso.
+
+\subsection*{Dalla dimostrazione alla regola pratica}
+Per due fattori non nulli, il prodotto ha valore assoluto pari al prodotto
+dei loro valori assoluti. Il segno è determinato dalla seguente tabella:
+\begin{center}
+\begin{tabular}{c|cc}
+$\cdot$ & $+$ & $-$\\ \hline
+$+$ & $+$ & $-$\\
+$-$ & $-$ & $+$
+\end{tabular}
+\end{center}
+Segni concordi danno un prodotto positivo; segni discordi danno un prodotto
+negativo. Se almeno un fattore è zero, il prodotto è zero.
+
+\subsection*{Esercizi}
+Ripeti i ragionamenti precedenti, giustificando ogni passaggio con una
+proprietà delle operazioni, per calcolare:
+\[4\cdot(-5),\qquad (-7)\cdot2,\qquad (-4)\cdot(-5).\]

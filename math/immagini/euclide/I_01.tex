@@ -1,0 +1,7 @@
+\begin{tikzpicture}[scale=0.85,line width=0.65pt,every node/.style={font=\small}]
+\def\gr#1{{\fontencoding{LGR}\selectfont #1}}
+\coordinate (A) at (0,0); \coordinate (B) at (2.6,0); \coordinate (C) at (1.3,2.251666);
+\draw[gray!65,thin] (A) circle (2.6); \draw[gray!65,thin] (B) circle (2.6);
+\draw (A)--(B)--(C)--cycle;
+\node[below] at (A) {\gr{A}}; \node[below] at (B) {\gr{B}}; \node[above] at (C) {\gr{G}};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.85,line width=0.65pt,every node/.style={font=\small}]
+\def\gr#1{{\fontencoding{LGR}\selectfont #1}}
+\coordinate (A) at (0,0);
+\coordinate (D) at (2,0);
+\coordinate (E) at (1,1.732);
+\coordinate (Z) at (3,1.732);
+\coordinate (B) at (3.3,0);
+\coordinate (G) at (1.65,2.858);
+\draw (A)--(B);
+\draw (A)--(G);
+\draw (D)--(E)--(Z)--(D);
+\draw (A)--(Z);
+
+
+\node[left] at (A) {\gr{A}};
+\node[below] at (D) {\gr{D}};
+\node[above] at (E) {\gr{E}};
+\node[right] at (Z) {\gr{Z}};
+\node[below] at (B) {\gr{B}};
+\node[above] at (G) {\gr{G}};
+\end{tikzpicture}
